@@ -18,8 +18,8 @@ Das Tutorial ist als **Open Educational Resource (OER)** konzipiert und kann zum
 
 Die folgenden Übersichten enthalten alle drei Module und ihre Einheiten mit direkten LiaScript-Links und Zeitangaben. / The following overviews list all three modules and their units, with direct LiaScript links and estimated durations.
 
-- [Deutsches Inhaltsverzeichnis](Inhaltsverzeichnis_de.md)
-- [English Table of Contents](Table-of-Contents_en.md)
+- [Deutsches Inhaltsverzeichnis](WissKIBits-Inhaltsverzeichnis_de.md)
+- [English Table of Contents](WissKIBits-Table-of-Contents_en.md)
 
 ---
 
