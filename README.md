@@ -14,6 +14,15 @@ Das Tutorial ist als **Open Educational Resource (OER)** konzipiert und kann zum
 
 ---
 
+## Inhaltsverzeichnisse / Tables of Contents
+
+Die folgenden Übersichten enthalten alle drei Module und ihre Einheiten mit direkten LiaScript-Links und Zeitangaben. / The following overviews list all three modules and their units, with direct LiaScript links and estimated durations.
+
+- [Deutsches Inhaltsverzeichnis](Inhaltsverzeichnis_de.md)
+- [English Table of Contents](Table-of-Contents_en.md)
+
+---
+
 ## Die drei Module
 
 Das Tutorial besteht aus drei inhaltlich aufeinander aufbauenden Modulen. Sie bilden gemeinsam einen Lernpfad, können jedoch auch modular nachgenutzt werden.
