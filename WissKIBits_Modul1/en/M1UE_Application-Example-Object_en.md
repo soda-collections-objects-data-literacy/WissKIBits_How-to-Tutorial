@@ -205,7 +205,7 @@ The development of a digital game is not automatically an instance of **E12 Prod
 
 Use the following resources:
 
-- **Official CIDOC CRM documentation, version 7.1.3:** This document contains the authoritative definitions, Scope Notes, class hierarchies and properties. [**Link**]([**Link**](https://cidoc-crm.org/sites/default/files/cidoc_crm_version_7.1.3.pdf) (CIDOC, 2024a)
+- **Official CIDOC CRM documentation, version 7.1.3:** This document contains the authoritative definitions, Scope Notes, class hierarchies and properties. [**Link**](https://cidoc-crm.org/sites/default/files/cidoc_crm_version_7.1.3.pdf) (CIDOC, 2024a)
 - **Web-based HTML navigator for CIDOC CRM:** The official presentation of **version 7.1.3** is suitable for looking up specific information. [**Link**](https://cidoc-crm.org/html/cidoc_crm_v7.1.3.html) (CIDOC, 2024b)
 - **CIDOC CRM Periodic Table:** A visual reference tool for exploring classes, properties and their relationships. [**Link**](https://remogrillo.github.io/cidoc-crm_periodic_table) (RemoGrillo & claude, 2026)
 

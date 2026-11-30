@@ -77,7 +77,7 @@ Ihr Ziel ist es, einen **kleinen Modellausschnitt in OWL formal abzubilden** und
 
 Greifen Sie auf die konzeptuelle Modellskizze und die ersten Zuordnungen zu CIDOC CRM zurück, die Sie in Modul 1 erarbeitet haben.
 
-![Konzeptuelle Mindmap](../assets/mindmap_en.png)
+![Formalisierung in CIDOC CRM](../assets/Mindmap.png)
 
 > **Abbildung:** Die Grafik zeigt die konzeptuelle Modellskizze eines Ausschnitts der Beispieldomäne.
 

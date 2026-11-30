@@ -385,7 +385,7 @@ https://games.m-e-g-a.org/ontology/game_characteristics/1.0/Game_characteristics
 
 Das folgende Video zeigt das Laden der Ontologie, die Aktualisierung des Adapters sowie das Erstellen und Importieren des Pathbuilders im anschließenden Schritt.
 
-!?[Video: Ontologie laden und Pathbuilder in WissKI importieren](../assets/pathbuilder-in-WissKI.mp4)
+!?[Video: Ontologie laden und Pathbuilder in WissKI importieren](../../assets/pathbuilder-in-WissKI.mp4)
 
 ### Warum ist dieser Schritt erforderlich?
 

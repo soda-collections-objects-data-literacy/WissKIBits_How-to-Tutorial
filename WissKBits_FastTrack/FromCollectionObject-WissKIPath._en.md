@@ -16,17 +16,17 @@ link: https://raw.githubusercontent.com/soda-collections-objects-data-literacy/W
 
 license: CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>
 
-comment: This Fast Track is part of the how-to tutorial “Ontology-Based Modeling of Research Data.” Using a video game collection as an example, it provides experienced users with a concise, hands-on workflow covering conceptual modeling and mapping to CIDOC CRM, ontology formalization, and the configuration of semantic paths in WissKI.
+comment: This Fast Track is part of the how-to tutorial “Ontology-Based Modelling of Research Data.” Using a video game collection as an example, it provides experienced users with a concise, hands-on workflow covering conceptual modelling and mapping to CIDOC CRM, ontology formalization, and the configuration of semantic paths in WissKI.
 
-title: WissKI Bits – Ontology-Based Modeling of Research Data
+title: WissKI Bits – Ontology-Based Modelling of Research Data
 
 module: Fast Track – From Collection Object to Data Entry in WissKI
 
 unit: Practice-Oriented Step-by-Step Guide for Advanced Users
 
-description: This WissKI Bit Fast Track guides experienced users through the practical steps of ontology-based research data modeling. Using a video game collection as an example, they create a conceptual model sketch, formalise selected concepts using CIDOC CRM, transfer a section of the ontology into Protégé, prepare a Draw.io diagram, and generate and import semantic paths and path groups into WissKI.
+description: This WissKI Bit Fast Track guides experienced users through the practical steps of ontology-based research data modelling. Using a video game collection as an example, they create a conceptual model sketch, formalise selected concepts using CIDOC CRM, transfer a section of the ontology into Protégé, prepare a Draw.io diagram, and generate and import semantic paths and path groups into WissKI.
 
-keywords: WissKI, CIDOC CRM, ontology, domain ontology, semantic modeling, research data, research data management, OER
+keywords: WissKI, CIDOC CRM, ontology, domain ontology, semantic modelling, research data, research data management, OER
 
 community: Scientific Communication Infrastructure (WissKI) and Collections, Objects, Data Literacy (SODa)
 
@@ -260,7 +260,7 @@ The WissKI Bits how-to tutorial uses the following CIDOC CRM properties, among o
 
 
 
-> **Note on Modeling:**
+> **Note on Modelling:**
 >
 > The table describes possible **semantic relationships** between the selected domain concepts. These have not yet been formally implemented in OWL.
 >
@@ -268,11 +268,11 @@ The WissKI Bits how-to tutorial uses the following CIDOC CRM properties, among o
 >
 > **Note on Naming:**
 >
-> The class names `Computer_Game` und `Game_Title` are simplified names used for the practical exercise.
+> The class names `Computer_Game` and `Game_Title` are simplified names used for the practical exercise.
 >
-> In a published domain ontology, classes can be uniquely identified using a dedicated namespace. One example is the [MEGA Game Characteristics Domain Ontology](https://games.m-e-g-a.org/ontology/game_characteristics/1.0/Game_characteristics_v1.0.3.rdf), in which the class `E35_Game_Title` is defined as a subclass of `E35 Title` definiert ist.
+> In a published domain ontology, classes can be uniquely identified using a dedicated namespace. One example is the [MEGA Game Characteristics Domain Ontology](https://games.m-e-g-a.org/ontology/game_characteristics/1.0/Game_characteristics_v1.0.3.rdf), in which the class `E35_Game_Title` is defined as a subclass of `E35 Title`.
 > 
-> It is useful to retain the CIDOC CRM identifier in the name of a domain-specific class, as this makes the mapping to the reference ontology explicit and facilitates the traceability of the modeling process. However, this does not replace the formal subclass relationship expressed through `rdfs:subClassOf`. The formal subclass relationship is expressed using `rdfs:subClassOf`.
+> It is useful to retain the CIDOC CRM identifier in the name of a domain-specific class, as this makes the mapping to the reference ontology explicit and facilitates the traceability of the modelling process. However, this does not replace the formal subclass relationship expressed through `rdfs:subClassOf`. The formal subclass relationship is expressed using `rdfs:subClassOf`.
 
 
 ---
@@ -299,7 +299,7 @@ The WissKI Bits how-to tutorial uses the following CIDOC CRM properties, among o
 
 You will now work with a **prepared Draw.io diagram with missing elements**, which visualises selected classes and relationships of a video game domain ontology (see the figure below):
 
-![Prepared Draw.io diagram](assets/Gruppe_B.dawio.png)
+![Prepared Draw.io diagram](assets/Gruppe_B.drawio.png)
 
 ---
 
@@ -367,7 +367,7 @@ You will now continue working in your **WissKI test instance in the SCS**.
 
 If you don't have your own WissKI instance yet, you can request one here: **https://manager.scs.sammlungen.io**
 
-In the video demonstration the following stept 1 an 2 are presented: 
+The video demonstration shows Steps 1 and 2 below:
 
 !?[Video Pathbuilder in WissKI importieren](assets/pathbuilder-in-WissKI.mp4)
 ---
@@ -376,8 +376,8 @@ In the video demonstration the following stept 1 an 2 are presented:
 
 > 1. Log in to your WissKI test instance.
 > 2. Navigate to **Configuration → WissKI → WissKI Ontology**.
-> 3. Delete the existing default ontology: **Delete ontology**
-> 4. Load the [Game Charcteristics Domain Ontology](https://games.m-e-g-a.org/ontology/game_characteristics/1.0/Game_characteristics_v1.0.3.rdf)  via its URL under **Pathbuilder Definition Import**.
+> 3. Check whether the required Game Characteristics Domain Ontology is already loaded and delete the existing default ontology: **Delete ontology**.
+> 4. If necessary, load the ontology [Game Charcteristics Domain Ontology](https://games.m-e-g-a.org/ontology/game_characteristics/1.0/Game_characteristics_v1.0.3.rdf) via its URL under **Pathbuilder Definition Import**.
 > 5. Update the **WissKI SALZ Adapter**:
 >    - Navigate to **Configuration → WissKI → WissKI Salz Adapters**.
 > 6. Edit the **Default Salz Adapter** and go to **Compute Type and Property Hierarchy and Domains and Ranges**.

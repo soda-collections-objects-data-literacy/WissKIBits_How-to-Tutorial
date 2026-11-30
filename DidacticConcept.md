@@ -199,7 +199,7 @@ Unit identifiers use **E** in German and **U** in English. The schedule below fo
 | M1UE | Exercise: CIDOC CRM formalisation – examine and justify two mappings | 20 min. |
 |  | **Total** | **90 min.** |
 
-**Total duration of Module 2: approximately 95 min., based on the individual units**
+**Total duration of Module 2: approximately 90 min., based on the individual units**
 
 | Unit | Content | Duration |
 |---|---|---:|
@@ -207,8 +207,8 @@ Unit identifiers use **E** in German and **U** in English. The schedule below fo
 | M2U0A | Activation: Preparing to work with Protégé | 15 min. |
 | M2U1 | Methods and workflows of semantic modelling | 5 min. |
 | M2U2 | Introduction to Protégé | 10 min. |
-| M2UE | Exercise: Semantic modelling with CIDOC CRM | 55 min. |
-|  | **Total** | **95 min.** |
+| M2UE | Exercise: Semantic modelling with CIDOC CRM | 50 min. |
+|  | **Total** | **90 min.** |
 
 The existing module overviews in both languages allocate 50 minutes to the final exercise and 90 minutes overall; both exercise files state 55 minutes. This concept transparently follows the 55 minutes stated in the exercise files. If the 90-minute framework is mandatory, the exercise needs to be adjusted to 50 minutes following a test run. Task time within a unit must not be confused with the unit's overall duration.
 
@@ -223,7 +223,7 @@ The existing module overviews in both languages allocate 50 minutes to the final
 
 ---
 
-**Total duration of the complete learning path: approximately 275 minutes (4 hours 35 minutes), excluding breaks and additional technical setup.** This is the arithmetic sum of the stated unit durations, not an empirically validated completion time. The extended workflow in Module 3 particularly needs testing with the target audience.
+**Total duration of the complete learning path: approximately 270 minutes (4 hours 30 minutes), excluding breaks and additional technical setup.** This is the arithmetic sum of the stated unit durations, not an empirically validated completion time. The extended workflow in Module 3 particularly needs testing with the target audience.
 
 ---
 

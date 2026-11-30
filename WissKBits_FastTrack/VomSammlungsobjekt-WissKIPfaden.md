@@ -300,7 +300,7 @@ Das WissKI-Bits-How-to-Tutorial verwendet unter anderem folgende bestehende CIDO
 **Übergang zur nächsten Übung:** In der nächsten Übung verwenden Sie das **vorbereitete Draw.io-Lückendiagramm** aus Modul 3. Sie vervollständigen das Diagramm gemäß der Konventionen, die der Transformationsdienst GNM-Service voraussetzt.
 
 > **Zur Vertiefung siehe Modul 2 (Dauer 90 Minuten):**
-> - [M2E0: Willkommen, Zielsetzung und Ablauf](https://liascript.github.io/course/?https://raw.githubusercontent.com/soda-collections-objects-data-literacy/WissKIBits_How-to-Tutorial/refs/heads/main/WissKIBits_Modul2/de/M2E0_Ablauf-Zielsetzung.md#1)
+> - [M2E00: Willkommen, Zielsetzung und Ablauf](https://liascript.github.io/course/?https://raw.githubusercontent.com/soda-collections-objects-data-literacy/WissKIBits_How-to-Tutorial/refs/heads/main/WissKIBits_Modul2/de/M2E00_Ablauf-Zielsetzung.md#1)
 
 ---
 
@@ -325,10 +325,7 @@ Sie arbeiten nun mit einem **vorbereiteten Draw.io-Lückendiagramm**, das die au
 >    - `P190 has symbolic content`,
 >    - `mega:E41_Game_Character_Name`.
 > 5. Prüfen Sie, ob die Klassen und Beziehungen **vollständige semantische Pfade** bilden, siehe hierfür **Modellierregeln in Draw.io**.
-> 6. Untersuchen Sie die **Attribute** des zentralen Startknotens, der Gruppenknoten und Endknoten des Diagramm. Wählen Sie dazu jeweils einen Knoten aus und öffnen Sie mit **Strg + M** (Windows) den Attributdialog. Prüfen Sie die folgenden Attribute:
->    - `element_id`,
->    - `group_name` und
->    - `name`.
+> 6. Untersuchen Sie die **Attribute** des zentralen Startknotens, der Gruppenknoten und der Endknoten. Wählen Sie dazu jeweils einen Knoten aus und öffnen Sie mit **Strg + M** (Windows) den Attributdialog. Prüfen Sie:
 >    - `element_id`,
 >    - `group_name` und
 >    - `name` sowie
@@ -391,7 +388,7 @@ Das folgende Video zeigt die Schritte 1 und 2:
 
 > 1. Loggen Sie sich in Ihre WissKI-Test-Instanz ein.
 > 2. Navigieren Sie zu **Configuration → WissKI → WissKI Ontology**.
-> 3. Löschen Sie die bestehende default Ontologie: **Delete Ontology**
+> 3. Prüfen Sie, ob die benötigte **Games-Domänenontologie** bereits geladen ist.
 > 4. Laden Sie die [Games-Domänenontologie](https://games.m-e-g-a.org/ontology/game_characteristics/1.0/Game_characteristics_v1.0.3.rdf) hier **Pathbuilder Definition Import** über die URL.
 > 5. Aktualisieren Sie den **WissKI Salz Adapter**:
 >    - Navigieren Sie **Configuration → WissKI → WissKI Salz Adapters**
@@ -453,8 +450,7 @@ Nach der Überprüfung des Pathbuilders können Sie die Struktur und -felder fü
 !?[Video Dateneingabe](assets/data-entry.mp4)
 
 
-**Ergebnis:** Hier stellen wir Ihnen einen [Pathbuilder Export](assets/games_ontology_20261020T220812) mit einigen Daten zum **Beispielobjekt: The Legend of Zelda: A Link to the Past** zur Verfügung.
-
+**Beispielkonfiguration:** Hier stellen wir Ihnen einen [Pathbuilder-Export](assets/games_ontology_20261020T220812) zur Verfügung. Er enthält die Pfad- und Feldkonfiguration, jedoch keine konkreten Datensätze zum Beispielobjekt **The Legend of Zelda: A Link to the Past**.
 
 ---
 

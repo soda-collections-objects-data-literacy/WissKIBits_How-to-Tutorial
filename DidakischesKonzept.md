@@ -187,7 +187,7 @@ Kennungen verwenden in der deutschen Fassung **E**, in der englischen **U**. Die
 | M1EÜ | Übung: CIDOC-CRM-Formalisierung – zwei Zuordnungen prüfen und begründen | 20 Min. |
 | | **Gesamt** | **90 Min.** |
 
-**Gesamtdauer Modul 2: ca. 95 Min. nach den Dauerangaben der Einheiten**
+**Gesamtdauer Modul 2: ca. 90 Min. nach den Dauerangaben der Einheiten**
 
 | Einheit | Inhalt | Dauer |
 |---|---|---:|
@@ -195,8 +195,8 @@ Kennungen verwenden in der deutschen Fassung **E**, in der englischen **U**. Die
 | M2E0A | Aktivierung: Arbeitsumgebung mit Protégé vorbereiten | 15 Min. |
 | M2E1 | Methoden und Workflows semantischer Modellierung | 5 Min. |
 | M2E2 | Einführung in Protégé | 10 Min. |
-| M2EÜ | Übung: Semantische Modellierung mit CIDOC CRM | 55 Min. |
-| | **Gesamt** | **95 Min.** |
+| M2EÜ | Übung: Semantische Modellierung mit CIDOC CRM | 50 Min. |
+| | **Gesamt** | **90 Min.** |
 
 Die bestehenden Modulübersichten beider Sprachen setzen für die Abschlussübung 50 Minuten und insgesamt 90 Minuten an; die Übungsdateien nennen jeweils 55 Minuten. Dieses Konzept übernimmt transparent die 55 Minuten der Übungsdateien. Soll der 90-Minuten-Rahmen verbindlich bleiben, muss die Übung nach einem Testlauf auf 50 Minuten abgestimmt werden. Die reine Bearbeitungszeit innerhalb einer Einheit ist nicht mit deren Gesamtdauer gleichzusetzen.
 
@@ -211,7 +211,7 @@ Die bestehenden Modulübersichten beider Sprachen setzen für die Abschlussübun
 
 ---
 
-**Gesamtzeit des vollständigen Lernpfads: ca. 275 Minuten (4 Stunden 35 Minuten), ohne Pausen und zusätzliche technische Einrichtung.** Dies ist die rechnerische Summe der angegebenen Einheitsdauern, keine empirisch validierte Bearbeitungszeit. Insbesondere der erweiterte Workflow in Modul 3 sollte mit der Zielgruppe erprobt werden.
+**Gesamtzeit des vollständigen Lernpfads: ca. 270 Minuten (4 Stunden 30 Minuten), ohne Pausen und zusätzliche technische Einrichtung.** Dies ist die rechnerische Summe der angegebenen Einheitsdauern, keine empirisch validierte Bearbeitungszeit. Insbesondere der erweiterte Workflow in Modul 3 sollte mit der Zielgruppe erprobt werden.
 
 ---
 

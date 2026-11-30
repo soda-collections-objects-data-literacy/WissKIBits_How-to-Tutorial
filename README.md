@@ -66,9 +66,10 @@ Für den vollständigen Lernpfad wird empfohlen, die drei Module in der vorgeseh
 
 Das Tutorial wird in **deutscher und englischer Sprache** veröffentlicht.
 
-- Dateien ohne Sprachsuffix enthalten die deutsche Originalfassung.
-- Englische Übersetzungen sind mit dem Suffix `_en` gekennzeichnet.
-- Die Kennungen der Module und Einheiten, beispielsweise `M1E1`, bleiben in beiden Sprachversionen identisch.
+- Die regulären Lerneinheiten liegen in den Unterordnern `de` und `en`.
+- Deutsche Einheiten verwenden die Kennung `E`, englische Einheiten die Kennung `U`, beispielsweise `M1E1` und `M1U1`.
+- Englische Einheitsdateien tragen überwiegend das Suffix `_en`.
+- Ergänzende Dokumente können abweichende Dateinamen verwenden.
 
 ---
 
@@ -110,7 +111,7 @@ Vielen Dank für das Interesse an den **SODa WissKI Bits**.
 
 Wir freuen uns über Feedback zum Tutorial. Rückmeldungen helfen uns, die Materialien weiterzuentwickeln und an die Anforderungen der Nutzer*innen anzupassen.
 
-**Feedback zum Tutorial:**  ????
+**Feedback zum Tutorial:**  [info@wiss-ki.eu](mailto:info@wiss-ki.eu)
 
 Weitere SODa-Selbstlernangebote finden Sie in der **[SODa Knowledge Base](https://sammlungen.io/kb/kb-suche?combine=&format%5B64%5D=64)**.
 
@@ -126,23 +127,23 @@ Der **SODa Helpdesk** unterstützt bei Fragen zur Arbeit mit Daten in wissenscha
 
 ## Zitiervorschlag
 
-Hastik, Canan; Schwenk, Gudrun; Fichtner, Mark (2026): *SODa WissKI Bits: Ontologiegestützte Modellierung von Forschungsdaten. Datenmodell entwickeln und implementieren am Beispiel.* Version 1.0.0. SODa – Sammlungen, Objekte, Datenkompetenzen. Zenodo. DOI: 10.5281/zenodo.22284468
+Hastik, Canan; Schwenk, Gudrun; Fichtner, Mark (2026): *WissKI Bits How-to-Tutorial: DEVELOPING AND IMPLEMENTING A DATA MODEL USING AN EXAMPLE* Version 1.0.0. SODa – Sammlungen, Objekte, Datenkompetenzen. Zenodo. DOI: 10.5281/zenodo.22914746
 
 ---
 
 ## Lizenz
 
-![CC BY 4.0 – Creative Commons](https://raw.githubusercontent.com/soda-collections-objects-data-literacy/WissKIBits_How-to-Tutorial/refs/heads/main/assets/cc-by.svg)
+[Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de)
 
 Sofern nicht anders angegeben, ist dieses Tutorial unter der Lizenz **Creative Commons Namensnennung 4.0 International (CC BY 4.0)** veröffentlicht.
 
 **Version:** v1.0.0 
 
-**Datum:** 2026-09-08  
+**Datum:** 2026-11-30 
 
 **Repository:** https://github.com/soda-collections-objects-data-literacy/WissKIBits_How-to-Tutorial
 
-**DOI:** 10.5281/zenodo.22284468
+**DOI:** 10.5281/zenodo.22914746
 
 ---
 
