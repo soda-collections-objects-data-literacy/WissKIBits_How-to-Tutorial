@@ -52,21 +52,22 @@ Einheit 0 (E00): **Willkommen, Zielsetzung und Ablauf**
 
 ## Willkommen bei WissKI Bits: Ontologiebasierte Modellierung von Forschungsdaten
 
-In **Modul 1: Von der Sammlung über Modellierentscheidungen zum Diagramm – verstehen und erklären** lernen Sie, wie Informationen über ein Sammlungsobjekt schrittweise in ein **konzeptionelles Modell** überführt werden können.
+In **Modul 1: Von der Sammlung über Modellierentscheidungen zum Diagramm – verstehen und erklären** erkunden Sie, wie Informationen über ein Sammlungsobjekt in ein **konzeptionelles Modell** überführt werden können.
 
-Anhand eines Beispiels aus einer **Computerspielsammlung** wechseln Sie von der Sammlungsperspektive zur Modellierungsperspektive. Dabei identifizieren Sie relevante Konzepte, Ereignisse und Beziehungen und untersuchen, wie diese zusammenhängen.
+Anhand eines Beispiels aus einer **Computerspielsammlung** wechseln Sie von der Sammlungsperspektive zur Modellierungsperspektive.
 
-Anschließend setzen Sie ausgewählte Elemente Ihrer Modellskizze mit Klassen und Eigenschaften des Referenzmodells **CIDOC CRM** in Beziehung und treffen erste nachvollziehbare Modellierungsentscheidungen.
+Anschließend setzen Sie ausgewählte Elemente Ihres konzeptionellen Modells mit **CIDOC CRM** in Beziehung.
 
-Die entstehende konzeptionelle Modellskizze bildet die Grundlage für die weitere Formalisierung in **Modul 2: Modellieren mit CIDOC CRM – verstehen und anwenden** und die spätere technische Implementierung in WissKI in **Modul 3: Vom Diagramm zu Pfaden – erläutern und anwenden**.
+Das entstehende konzeptionelle Modell bildet die Grundlage für die weitere **Formalisierung** in **Modul 2: Modellieren mit CIDOC CRM – verstehen und anwenden** und die spätere **technische Implementierung in WissKI** in **Modul 3: Vom Diagramm zu Pfaden – erläutern und anwenden**.
 
 > **Worum geht es in diesem Modul?**
 >
-> Ausgehend von Informationen über ein konkretes Sammlungsobjekt untersuchen Sie, welche fachlichen Konzepte, Ereignisse und Beziehungen für dessen Beschreibung relevant sind.
+> Ausgehend von **Informationen über ein Sammlungsobjekt** identifizieren Sie relevante **Konzepte, Ereignisse und Beziehungen** und strukturieren diese in einer **konzeptionellen Modellskizze des Gegenstandsbereichs**.
 >
-> Sie strukturieren diese Informationen in einer ersten **konzeptionellen Modellskizze**, präzisieren ihre Bedeutung und lernen, wie ausgewählte Elemente mithilfe von **CIDOC CRM** beschrieben werden können.
+> Anschließend untersuchen Sie, wie ausgewählte Elemente mithilfe von **CIDOC CRM** dargestellt werden können, und treffen erste Modellierungsentscheidungen.
 >
 > Die entstandene Modellskizze dient als Ausgangspunkt für die weitere Formalisierung in **Modul 2: Modellieren mit CIDOC CRM – verstehen und anwenden**.
+
 
 ---
 
